@@ -14,7 +14,7 @@ Description: Make Wayland optional
 
 --- a/CMakeLists.txt
 +++ b/CMakeLists.txt
-@@ -29,17 +29,22 @@
+@@ -29,17 +29,23 @@
  include(KDEGitCommitHooks)
  include(ECMDeprecationSettings)
  
@@ -30,6 +30,7 @@ Description: Make Wayland optional
 -                       TYPE REQUIRED
 -                      )
 +find_package(Qt6 ${QT_MIN_VERSION} CONFIG REQUIRED Core DBus Gui Test)
++find_package(Qt6GuiPrivate ${QT_MIN_VERSION} REQUIRED NO_MODULE)
 +find_package(Qt6WaylandClient ${QT_MIN_VERSION} CONFIG)
 +set(HAVE_WAYLAND ${Qt6WaylandClient_FOUND})
 +message(STATUS "HAVE_WAYLAND: ${HAVE_WAYLAND}")
