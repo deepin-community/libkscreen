@@ -1,3 +1,9 @@
+libkscreen (4:6.2.1-1deepin2) unstable; urgency=medium
+
+  * Bump version to 4:6.2.1-1deepin2
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:32:01 +0800
+
 libkscreen (4:6.2.1-1deepin1) unstable; urgency=medium
 
   * update symbols.
